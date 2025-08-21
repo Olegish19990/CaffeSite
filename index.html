@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coffee Dreams - Затишна кав'ярня в центрі міста</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+   
+    <header class="header">
+        <div class="container">
+            <h1 class="header__title">Coffee Dreams</h1>
+            <p class="header__subtitle">Місце, де народжуються мрії за чашкою кави</p>
+        </div>
+    </header>
+
+ 
+    <main class="main">
+        <div class="container">
+           
+            <section class="about">
+                <h2 class="about__title">Ласкаво просимо до Coffee Dreams</h2>
+                <div class="about__content">
+                    <div class="about__description">
+                        <p>Наша затишна кав'ярня - це місце, де час сповільнюється, а аромати свіжозвареної кави створюють неповторну атмосферу тепла та комфорту. Ми ретельно відбираємо найкращі сорти кави з усього світу та готуємо їх з любов'ю до кожного гостя.</p>
+                        
+                        <p>У Coffee Dreams ви знайдете не лише чудову каву, але й домашню випічку, легкі закуски та дружню атмосферу, яка сприяє приємному спілкуванню або спокійному усамітненню з книжкою.</p>
+                        
+                        <p>Наші досвідчені бариста готові вразити вас як класичними напоями, так і авторськими рецептами, створеними спеціально для справжніх цінувальників кавової культури.</p>
+                    </div>
+                    
+                    <div class="about__info">
+                        <h3 class="about__info-title">Про нашу кав'ярню</h3>
+                        
+                        <div class="about__atmosphere">
+                            <div class="about__atmosphere-title">🏠 Атмосфера:</div>
+                            <p>Тепла та затишна атмосфера у стилі лофт з м'яким освітленням, зручними кріслами біля каміна, живими рослинами та тихою джазовою музикою. Ідеальне місце для зустрічей з друзями, романтичних побачень або роботи з ноутбуком у спокійній обстановці.</p>
+                        </div>
+                        
+                        <div class="about__address">
+                            <div class="about__address-title">📍 Наша адреса:</div>
+                            <p>м. Київ, вул. Хрещатик, 25<br>
+                            ТРЦ "Арена Сіті", 2 поверх<br>
+                            🕒 Режим роботи: 08:00 - 23:00<br>
+                            📞 Телефон: +380 44 123-45-67</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+        
+            <section class="booking">
+                <h2 class="booking__title">Забронювати столик</h2>
+                <form class="booking__form" id="bookingForm">
+                    <div class="booking__form-row">
+                        <div class="booking__form-group">
+                            <label for="name" class="booking__label">Ваше ім'я *</label>
+                            <input type="text" id="name" name="name" class="booking__input" required>
+                        </div>
+                        <div class="booking__form-group">
+                            <label for="phone" class="booking__label">Телефон *</label>
+                            <input type="tel" id="phone" name="phone" class="booking__input" required>
+                        </div>
+                    </div>
+
+                    <div class="booking__form-row">
+                        <div class="booking__form-group">
+                            <label for="date" class="booking__label">Дата відвідування *</label>
+                            <input type="date" id="date" name="date" class="booking__input" required>
+                        </div>
+                        <div class="booking__form-group">
+                            <label for="time" class="booking__label">Час *</label>
+                            <select id="time" name="time" class="booking__select" required>
+                                <option value="">Оберіть час</option>
+                                <option value="08:00">08:00</option>
+                                <option value="09:00">09:00</option>
+                                <option value="10:00">10:00</option>
+                                <option value="11:00">11:00</option>
+                                <option value="12:00">12:00</option>
+                                <option value="13:00">13:00</option>
+                                <option value="14:00">14:00</option>
+                                <option value="15:00">15:00</option>
+                                <option value="16:00">16:00</option>
+                                <option value="17:00">17:00</option>
+                                <option value="18:00">18:00</option>
+                                <option value="19:00">19:00</option>
+                                <option value="20:00">20:00</option>
+                                <option value="21:00">21:00</option>
+                                <option value="22:00">22:00</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="booking__form-row">
+                        <div class="booking__form-group">
+                            <label for="guests" class="booking__label">Кількість гостей *</label>
+                            <select id="guests" name="guests" class="booking__select" required>
+                                <option value="">Оберіть кількість</option>
+                                <option value="1">1 гість</option>
+                                <option value="2">2 гостя</option>
+                                <option value="3">3 гостя</option>
+                                <option value="4">4 гостя</option>
+                                <option value="5">5 гостей</option>
+                                <option value="6">6 гостей</option>
+                                <option value="7">7 гостей</option>
+                                <option value="8">8+ гостей</option>
+                            </select>
+                        </div>
+                        <div class="booking__form-group">
+                            <label for="email" class="booking__label">Email</label>
+                            <input type="email" id="email" name="email" class="booking__input">
+                        </div>
+                    </div>
+
+                    <div class="booking__form-group">
+                        <label for="preferences" class="booking__label">Особливі побажання</label>
+                        <textarea id="preferences" name="preferences" class="booking__textarea" placeholder="Розкажіть нам про ваші побажання: столик біля вікна, дитячий стільчик, святкування особливої події тощо."></textarea>
+                    </div>
+
+                    <button type="submit" class="booking__button">Забронювати столик</button>
+                </form>
+            </section>
+        </div>
+    </main>
+
+
+    <footer class="footer">
+        <div class="container">
+            <p class="footer__text">© 2024 Coffee Dreams. Усі права захищені. Створено з ❤️ для любителів кави</p>
+        </div>
+    </footer>
+
+   
+    <div class="overlay" id="overlay"></div>
+    <div class="success-message" id="successMessage">
+        <h3 class="success-message__title">Дякуємо за бронювання! ☕</h3>
+        <p class="success-message__text">Ваш столик успішно заброньовано. Ми зв'яжемося з вами найближчим часом для підтвердження броні.</p>
+        <button class="success-message__button" id="closeMessage">Закрити</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
